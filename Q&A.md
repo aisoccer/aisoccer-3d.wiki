@@ -1,0 +1,1 @@
+Please send your question or report a bug in the [github repository](https://github.com/aisoccer/aisoccer-3d/issues) to help us improve the system.
