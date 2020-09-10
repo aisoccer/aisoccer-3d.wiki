@@ -1,6 +1,10 @@
-AI Soccer 3D simulation runs on Webots Robot Simulator in Windows (8.1 and 10) and Linux (>16.04) operating system . Below explains how to download and use the AI Soccer 3D simulation world for AI development.
+AI Soccer 3D simulation runs on Webots Robot Simulator in Windows (8.1 and 10) and Linux (>16.04) operating systems. 
 
-### **0. (Python users only) Install required packages**
+Please follow the next steps to download and use the AI Soccer 3D simulation environment for AI World Cup 2020 development.
+
+**Important**: If you use Windows and don't have a Python environment and Webots installed you can use the installer package in the [releases](https://github.com/aisoccer/aisoccer-3d/releases) page to install and set all the required software automatically. *(remember to choose the option ADD TO PATH while in the installing Miniconda step)*
+
+### **0. Install Python and the required libraries**
 
 A Python 3 environment is necessary to run the AI Soccer 3D environment.
 
@@ -10,6 +14,8 @@ Download Python 3.7 via:
 2. [Anaconda Environment](https://www.anaconda.com/)
 
 **Obs:** Installing Python with Anaconda installs necessary packages to run the 'examples' provided in the AI Soccer 3D environment. If not, the necessary libraries should be installed using the 'pip' package manager.
+
+Required Libraries: **h5py, numpy==1.16.0, tensorflow, torch, torchvision, matplotlib**
 
 ### **1. Install Webots Robot Simulator**
 
@@ -26,21 +32,25 @@ Before running the AI Soccer 3D simulator, the PYTHONPATH environment variable s
 1. Windows: Set PYTHONPATH in the system environment variables to "C:\Program Files\Webots/lib/controller/python3X"
 2. Linux: Set PYTHONPATH in the system environment variables to "/usr/local/webots/lib/controller/python3X"
 
-For example, if you use Python 3.7 in Windows your command should be: "C:\Program Files\Webots/lib/controller/python37".
+For example, if you use Python 3.7 in Windows you should set the PYTHON PATH in your environment variables to: "C:\Program Files\Webots/lib/controller/python37".
+
+For example, if you use Python 3.7 in Linux you can run the following command in the terminal before opening webots: "export PYTHONPATH=/usr/local/webots/lib/controller/python37".
 
 ### **2. Run AI Soccer 3D simulation in Webots**
 
-There are 2 types of robots in the AI Soccer 3d simulator. You can choose which robot to train by choosing two types of world files: "aiwc_stadium_1.wbt" and "aiwc_stadium_2.wbt".
+There are 2 types of robots in the AI Soccer 3d simulator. You can choose which robot to use by choosing two types of world files: "aisoccer_1.wbt" and "aisoccer_2.wbt".
 
-Open 'aiwc_stadium1.wbt' or 'aiwc_stadium2.wbt' in 'worlds' directory of AI Soccer 3D simulation. When you 'run' (Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+**AI WORLD CUP 2020 uses the "aisoccer_2.wbt" world. Therefore, focus your development to this enviroment.**
 
-- The current version of the simulator need a license. Please contact the AI Soccer 3D simulator managers to get a license.
+Open 'aiwc_soccer2.wbt' in 'worlds' directory of AI Soccer 3D simulation. When you 'run' (Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+
+- The current version of the simulator need a license. Please contact the AI World Cup 2020 administrators to get a license.
 
 - For a faster simulation, you can lower the quality of the main view. Go to Tools->Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes.
 
 ### **3. Modify configuration file 'config.json'**
 
-'config.json' file in the root directory of 'test_world' simulation sets some game options and set players. **"executable" and "datapath" paths are the relative paths from the root directory of 'test_world_3d' simulation.**
+'config.json' file in the root directory of 'aisoccer-3d' simulation sets some game options and set players. **"executable" and "datapath" paths are the relative paths from the root directory of 'aisoccer-3d' simulation.**
 
 Fields in "rule" specify the game options (in the official matches, default values will be used):
 1. "game_time": the game duration in seconds (default: 300).
@@ -74,6 +84,6 @@ Fields in "tool" specify the extra settings:
 
 If you wish to run the deep learning examples, python numerical computation libraries, such as numpy, and deep learning libraries should be installed. 
 
-The examples are installed using [PyTorch library](https://pytorch.org/).
+The deep learning sample codes are implemented using [PyTorch library](https://pytorch.org/).
 
-The AI Soccer 3D simulator is compatible with [Tensorflow library](https://www.tensorflow.org/).
+The AI Soccer 3D simulator is also compatible with [Tensorflow library](https://www.tensorflow.org/).
