@@ -36,7 +36,7 @@ For example, if you use Python 3.7 in Windows you should set the PYTHON PATH in 
 
 For example, if you use Python 3.7 in Linux you can run the following command in the terminal before opening webots: "export PYTHONPATH=/usr/local/webots/lib/controller/python37".
 
-### **2. Run AI Soccer 3D simulation in Webots**
+### **3. Run AI Soccer 3D simulation in Webots**
 
 There are 2 types of robots in the AI Soccer 3d simulator. You can choose which robot to use by choosing two types of world files: "aisoccer_1.wbt" and "aisoccer_2.wbt".
 
@@ -48,7 +48,7 @@ Open 'aiwc_soccer2.wbt' in 'worlds' directory of AI Soccer 3D simulation. When y
 
 - For a faster simulation, you can lower the quality of the main view. Go to Tools->Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes.
 
-### **3. Modify configuration file 'config.json'**
+### **4. Modify configuration file 'config.json'**
 
 'config.json' file in the root directory of 'aisoccer-3d' simulation sets some game options and set players. **"executable" and "datapath" paths are the relative paths from the root directory of 'aisoccer-3d' simulation.**
 
@@ -80,7 +80,11 @@ Fields in "tool" specify the extra settings:
 4. "record_path": the path in the PC where the recorded video will be stored (default: ""). **This is the path where the video is to be saved and not the filename of the video.** The filename of the video is automatically set as '[{timestamp}]{team_a_name}_{team_b_name}.mp4'.  **With the default empty string, the simulator will attempt to save the video in the root directory '/'. You must specify an adequate path for the video to be stored.**
 5. "replay": set replay function after scoring situations.
 
-### **4. (Optional) Install Python numerical computation and deep learning libraries**
+Fields in "license" specify your license information:
+1. "email": the e-mail registered by your team to receive the key from the AIWC 2020 administrator.
+2. "signature": the key you received by email from the AIWC 2020 administrator.
+
+### **5. (Optional) Install Python numerical computation and deep learning libraries**
 
 If you wish to run the deep learning examples, python numerical computation libraries, such as numpy, and deep learning libraries should be installed. 
 
