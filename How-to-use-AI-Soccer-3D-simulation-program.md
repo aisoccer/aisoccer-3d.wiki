@@ -15,7 +15,7 @@ Download Python 3.7 via:
 
 **Obs:** Installing Python with Anaconda installs necessary packages to run the 'examples' provided in the AI Soccer 3D environment. If not, the necessary libraries should be installed using the 'pip' package manager.
 
-Required Libraries: **h5py, numpy==1.16.0, tensorflow, torch, torchvision, matplotlib**
+Required Libraries: **h5py, numpy==1.16.0, tensorflow, torch==1.5.0, torchvision==0.6.0, matplotlib**
 
 ### **1. Install Webots Robot Simulator**
 
@@ -86,4 +86,4 @@ If you wish to run the deep learning examples, python numerical computation libr
 
 The deep learning sample codes are implemented using [PyTorch library](https://pytorch.org/).
 
-The AI Soccer 3D simulator is also compatible with [Tensorflow library](https://www.tensorflow.org/).
+The AI Soccer 3D simulator is also compatible with [Tensorflow library](https://www.tensorflow.org/). The *tensorflow* version to be used in AIWC 2020 will be defined soon.
