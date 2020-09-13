@@ -79,6 +79,8 @@ Fields in "tool" specify the extra settings:
 3. "record": if set to true, the game is recorded and saved at "record_path" when the game ends. This setting cannot be used with "repeat" option. **If "repeat" is set to true, "record" will internally be forced to be false** (default: false). **After the game is finished, recording takes several minutes to save the video. You need to wait until 'INFO: Video creation finished.' is shown in the Webots Console (Ctrl + L).**
 4. "record_path": the path in the PC where the recorded video will be stored (default: ""). **This is the path where the video is to be saved and not the filename of the video.** The filename of the video is automatically set as '[{timestamp}]{team_a_name}_{team_b_name}.mp4'.  **With the default empty string, the simulator will attempt to save the video in the root directory '/'. You must specify an adequate path for the video to be stored.**
 5. "replay": set replay function after scoring situations.
+6. "patch_visible": If true, show the robot patch to help the gamer to identify robots.
+7. "show_comments": If true, the comments from the commentator are displayed on the screen and not only spoken by the text-to-speech system.
 
 Fields in "license" specify your license information:
 1. "email": the e-mail registered by your team to receive the key from the AIWC 2020 administrator.
